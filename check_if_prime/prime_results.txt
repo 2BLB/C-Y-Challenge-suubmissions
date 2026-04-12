@@ -1,0 +1,7 @@
+42 is not prime
+29 is prime
+11 is prime
+50 is not prime
+20 is not prime
+23333 is prime
+75 is not prime
